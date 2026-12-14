@@ -62,3 +62,47 @@ Plus qu'un simple console.log().
 ***italique***
 ~~barré~~
 ```
+
+### Husky : un bon chien de garde
+
+Avant de commit il sera là pour être sûr qu'il est acceptable. 
+
+Il peut vérifier le code avec un linter, lancer des tests unitaires, etc.
+
+Votre SAM du code, en un peu plus agressif !
+
+### CI pour Continuous Integration
+
+Gitlab vs Github
+
+Différents pings pour différents actions :
+
+- commit => build de l'application
+- merge request => création d'une mise à jour
+- commit sur une branche parent => check conflicts sur les enfants
+
+CD pour Continuous Delivery
+
+Métiers : DevOps
+
+### Docker : la baleine bleue
+
+Emuler vs Virtualiser vs Mimer
+
+Régler le téléphone arabe des environnements de dev.
+
+Il suffit :
+- d'installer Docker
+- un ficheir de configuration (Dockerfile)
+- Démarrer notre container
+
+### La QA : vous mais en mieux
+
+Code review ? Pas eux mais jsute avant de leur donner du travail
+
+- tester en conditions réelles
+- Faire le point sur les avancées générales
+- Mutualiser les solutions
+- Conserver une homogénéité du code
+- Actifs dans les releases
+- Pas de surhommes non plus
