@@ -106,3 +106,18 @@ Code review ? Pas eux mais jsute avant de leur donner du travail
 - Conserver une homogénéité du code
 - Actifs dans les releases
 - Pas de surhommes non plus
+
+
+## Faire des Tests
+
+Tester ne dois pas être douter !
+
+Un test c'est confronter le code à des situations réelles pour vérifier qu'il se comporte comme attendu.
+
+### BDD vs TDD
+
+- BDD : Behavior Driven Development
+- TDD : Test Driven Development
+
+la différence est que le TDD est une approche de développement logiciel qui se concentre sur l'écriture de tests avant d'écrire le code, tandis que le BDD est une approche qui se concentre sur la collaboration entre les développeurs, les testeurs et les parties prenantes pour définir le comportement attendu du logiciel.
+
